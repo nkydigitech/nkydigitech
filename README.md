@@ -15,7 +15,7 @@
 
 I build infrastructure that doesn't break at 3 AM.
 
-15 years running a cybercafe taught me something I still carry into every deployment: real users don't care about your stack. They care that things just work. That pulled me from managing physical machines into automating cloud infrastructure, and it's why I'm particular about building systems that hold up under pressure.
+I ran a cybercafé for five years, from 2007 to 2012. Whenever the network went down, my customers had one question. “How soon can we get back online?” I still think about that when I’m checking whether a deployment worked.
 
 Today I help remote teams (UK, US, EMEA) stop SSH-ing into prod. I turn manual, 3 AM-breaking deploys into **1-min automated pipelines: Lint → Dry-Run → Deploy** with GitHub Actions + Ansible + Terraform.
 
