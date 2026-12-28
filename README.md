@@ -68,11 +68,11 @@ Multi-agent AI system on Kubernetes — 7 agents (customer, supervisor, RAG, mem
 
 Event-driven agent patterns on AWS serverless — EventBridge choreography vs Step Functions orchestration, Lambda agents in Python.
 
-### 🛒 CloudMart — GitOps E-Commerce on Kubernetes
+### 🛒 CloudMart — My Kubernetes and GitOps lab
 
 🔗 https://github.com/nkydigitech/cloudmart
 
-Cloud-native e-commerce on Minikube — Docker, ArgoCD, NGINX Ingress, FastAPI, PostgreSQL 15, with a Jumia-style UI, real images, Naira prices and login/signup. Live: https://nkydigitech.github.io/cloudmart/
+I built CloudMart to practise deploying services on Minikube. The [storefront](https://nkydigitech.github.io/cloudmart/) uses sample products priced in naira and simulates checkout. In a separate [Kubernetes test](https://github.com/nkydigitech/cloudmart/actions/runs/52274036921), a sample order sent through FastAPI was still there after the PostgreSQL pod was replaced.
 
 ### 🗳 Ballot Trust 360 — Nigerian Election Trust Suite
 
